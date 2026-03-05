@@ -64,10 +64,6 @@ actor "lisseuse kandle" as lisseuse
 payerLivraison --- transport
 telechargement --- lisseuse 
 
-
-
-
-
 @enduml
 ```
 
